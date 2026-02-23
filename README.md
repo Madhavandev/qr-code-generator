@@ -1,0 +1,1 @@
+this qr code generator
